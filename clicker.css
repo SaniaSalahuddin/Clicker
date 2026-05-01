@@ -1,0 +1,25 @@
+.circle{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: grow 5s forwards;
+    color: black;
+   font-weight: bold;
+}
+@keyframes grow {
+    from{
+        transform: scale(1);
+opacity: 1;
+font-size: 10px;
+    }
+    to{
+        transform: scale(3);
+        opacity: 0;
+        font-size: 30px;
+    }
+    
+}
